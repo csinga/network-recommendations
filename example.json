@@ -1,0 +1,35 @@
+{
+  "k": 2,
+  "history": {
+    "A": [
+      "GIS",
+      "Python",
+      "Raster"
+    ],
+    "B": [
+      "GIS",
+      "Raster",
+      "Python"
+    ],
+    "C": [
+      "SQL",
+      "Python",
+      "GIS"
+    ],
+    "D": [
+      "Python",
+      "SQL",
+      "Raster"
+    ],
+    "E": [
+      "Raster",
+      "GIS",
+      "SQL"
+    ],
+    "F": [
+      "GPS",
+      "Routing",
+      "Mobile"
+    ]
+  }
+}
